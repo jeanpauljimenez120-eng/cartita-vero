@@ -1,0 +1,116 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(#050816, #111827,#000);
+    font-family:Arial, Helvetica, sans-serif;
+    overflow:hidden;
+}
+
+.caja{
+    background: rgba(255, 255, 255,.08);
+    backdrop-filter:blur(10px);
+    padding: 40px; 
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    width: 350px;
+    box-shadow: 0 0 30px rgba(255 ,255 ,255,.15);
+}
+
+h1{
+    font-size: 60px;
+    margin: 0;
+    animation: latido 1s infinite;
+}
+
+@keyframes latido {
+    0%{transform: scale(1);}
+    50%{transform: scale(1.15);}
+    100%{transform: scale(1);}
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button{
+    transform: scale(1.05);
+}
+
+#carta{
+    display: none;
+}
+
+#Estrellas{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+     radial-gradient(white 1px, transparent 1px),
+     radial-gradient(white 1px, transparent 1px);
+     background-size: 50px 50px, 80px 80px;
+     background-position: 0 0, 25px 25px;
+     opacity: .5;
+     z-index: -1;
+
+}
+
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    #carta{
+        display: none;
+        animation: aparecer 1s ease;
+    
+}
+
+#cartafinal{
+    display: none;
+}
+
+#foto,
+#contador,
+#botonfinal {
+    display: none;
+}
+
+.corazon{
+    position: fixed;
+    top: -50px;
+    z-index: 9999;
+    pointer-events: none;
+    animation: caer linear forwards;
+}
+
+@keyframes caer{
+    from{
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+
+    to{
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}

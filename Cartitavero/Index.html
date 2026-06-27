@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<head LANG="ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="widht=device-widht, initial-scale=1.0">
+    <title>Para ti 🩶</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>    
+
+<body>
+    <div id="Estrellas"></div>
+
+    <div class="caja" id="login">
+        <h1>🩶</h1>
+        <h2>Hola mi amor</h2>
+        <p>Esta es mi cartita virtual de tu cumple.</p>
+        <h2>Te prepare algo solo para ti...</h2>
+        <p>Ingresa la constraseña 💌</p>
+        <input type="password" id="clave" placeholder="constraseña">
+        <br>
+        <button onclick="entrar()">Abrir mi carta🩶🩶</button>
+
+    </div>
+
+    <div class="caja" id="carta">
+        <audio id="musica" src="fotos/musica/cancion.mp3"></audio>
+
+        <button onclick="reproducirmusica()">
+            Reproducir nuestra cancion🎵
+        </button>
+
+        <button onclick="continuar()">
+            continuar
+        </button>
+
+        <p id="mensaje"></p>
+
+    </div>
+
+    <div class="caja" id="cartafinal">
+        
+        <div id="textoCarta"></div>
+
+              <div id="contador" style="display: none;"></div>
+
+        <button id="botonfinal" style="display: none;" onclick="mostrarfinal()">
+        Eso no es todo...💗
+        </button>
+
+    </div>
+
+
+    <script src="Script.js"></script>
+
+</body>
+
+</html>
